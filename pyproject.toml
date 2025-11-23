@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bcup"
+version = "0.1.0"
+description = "Borroughs Cut Up tool"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = ["spacy>=3.5,<4.0"]
+
+[project.scripts]
+bcup = "bcup.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["bcup"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+pythonpath = ["."]
+
